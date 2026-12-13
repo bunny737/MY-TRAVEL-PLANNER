@@ -4,5 +4,5 @@ django-environ==0.11.*
 gunicorn==23.*
 whitenoise==6.*
 # Admin MFA (owner decision 2026-10-25): authenticator-app codes for the Django admin.
-django-otp==1.7.*
+django-otp==1.8.*
 qrcode==8.*
